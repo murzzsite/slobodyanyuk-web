@@ -1,4 +1,10 @@
 User-agent: *
+Disallow: /slobodyanyuk-web/materials.html
+Disallow: /slobodyanyuk-web/outreach.html
+Disallow: /slobodyanyuk-web/presentation.html
+Disallow: /slobodyanyuk-web/scripts.html
+Disallow: /slobodyanyuk-web/recommendations.html
+Disallow: /slobodyanyuk-web/raspakovka.html
 Allow: /
 
 Sitemap: https://murzzsite.github.io/slobodyanyuk-web/sitemap.xml
