@@ -1,0 +1,32 @@
+{
+  "site": "https://murzzsite.github.io/slobodyanyuk-web",
+  "updated": "2026-12-14",
+  "awaiting": [
+    {
+      "slug": "lending-ili-sayt-pod-klyuch",
+      "path": "articles/lending-ili-sayt-pod-klyuch.md",
+      "title": "Лендинг или сайт под ключ: как выбрать под свою задачу",
+      "description": "Чем одностраничный сайт отличается от сайта под ключ, сколько стоит каждый вариант и как понять, что подойдёт вашей задаче.",
+      "reading_time": "5 мин чтения",
+      "preview_url": "https://murzzsite.github.io/slobodyanyuk-web/blog/preview/c859eb3129f9/lending-ili-sayt-pod-klyuch/"
+    },
+    {
+      "slug": "telegram-bot-dlya-zayavok-i-zapisi",
+      "path": "articles/telegram-bot-dlya-zayavok-i-zapisi.md",
+      "title": "Telegram-бот для заявок и записи: когда он нужен",
+      "description": "Когда бизнесу нужен Telegram-бот для заявок или записи, что он делает, что продумать до разработки и сколько это стоит.",
+      "reading_time": "5 мин чтения",
+      "preview_url": "https://murzzsite.github.io/slobodyanyuk-web/blog/preview/aa2d3c1a7f80/telegram-bot-dlya-zayavok-i-zapisi/"
+    },
+    {
+      "slug": "zayavki-s-sayta-v-amocrm",
+      "path": "articles/zayavki-s-sayta-v-amocrm.md",
+      "title": "Заявки с сайта в amoCRM: как убрать ручной перенос",
+      "description": "Как связать сайт, Telegram-бот и amoCRM, чтобы заявки не переписывали руками: где теряются обращения, что подключить и с чего начать.",
+      "reading_time": "5 мин чтения",
+      "preview_url": "https://murzzsite.github.io/slobodyanyuk-web/blog/preview/7a2518dd90f7/zayavki-s-sayta-v-amocrm/"
+    }
+  ],
+  "scheduled": [],
+  "published": []
+}

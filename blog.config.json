@@ -1,0 +1,40 @@
+{
+  "siteName": "Никита Слободянюк",
+  "siteUrl": "https://murzzsite.github.io/slobodyanyuk-web",
+  "lang": "ru",
+  "repo": "murzzsite/slobodyanyuk-web",
+  "ref": "N26X74HBAE",
+  "workerUrl": "https://lead-relay.leestygpt.workers.dev",
+  "blogTitle": "Блог",
+  "blogDescription": "О сайтах, Telegram-ботах и связке с CRM: что выбрать и как убрать ручной перенос заявок.",
+  "homeTitle": "Полезные статьи",
+  "author": {
+    "name": "Никита Слободянюк",
+    "jobTitle": "",
+    "type": "Person"
+  },
+  "ctaTitle": "Есть задача?",
+  "ctaText": "Оставьте заявку или опишите задачу своими словами. Разбор бесплатный, срок и сумму называю до старта.",
+  "ctaButton": "Оставить заявку",
+  "ctaUrl": "/#contact",
+  "disclaimer": "",
+  "telegramNotify": true,
+  "cadenceDays": 7,
+  "homeLatest": 3,
+  "staticPages": [
+    "/",
+    "/privacy.html"
+  ],
+  "indexNowKey": "df47cae2a5372d9b5ce261b9859c3590",
+  "previewSecret": "3cd26fe7afbd6073",
+  "theme": {
+    "accent": "var(--live)",
+    "accent-soft": "color-mix(in srgb, var(--live) 10%, #ffffff)",
+    "bg": "var(--paper)",
+    "surface": "var(--raise)",
+    "ink": "var(--ink)",
+    "text": "var(--ink)",
+    "soft": "var(--muted)",
+    "line": "var(--dash)"
+  }
+}
