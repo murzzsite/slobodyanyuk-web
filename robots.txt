@@ -5,6 +5,9 @@ Disallow: /slobodyanyuk-web/presentation.html
 Disallow: /slobodyanyuk-web/scripts.html
 Disallow: /slobodyanyuk-web/recommendations.html
 Disallow: /slobodyanyuk-web/raspakovka.html
+Disallow: /slobodyanyuk-web/launch.html
+Disallow: /slobodyanyuk-web/karty.html
+Disallow: /slobodyanyuk-web/kanaly.html
 Allow: /
 
 Sitemap: https://murzzsite.github.io/slobodyanyuk-web/sitemap.xml
