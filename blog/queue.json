@@ -3,6 +3,38 @@
   "updated": "2026-12-16",
   "awaiting": [
     {
+      "slug": "chto-podgotovit-pered-zakazom-sayta",
+      "path": "articles/chto-podgotovit-pered-zakazom-sayta.md",
+      "title": "Что подготовить перед заказом сайта",
+      "description": "Короткий список того, что стоит собрать до разговора с разработчиком: задача, услуги, материалы, заявки и доступы.",
+      "reading_time": "2 мин чтения",
+      "preview_url": "https://murzzsite.github.io/slobodyanyuk-web/blog/preview/64df59a0e6fb/chto-podgotovit-pered-zakazom-sayta/"
+    },
+    {
+      "slug": "chto-proverit-posle-zapuska-sayta",
+      "path": "articles/chto-proverit-posle-zapuska-sayta.md",
+      "title": "Что проверить в первые дни после запуска сайта",
+      "description": "Список проверок в первые дни после запуска: формы, телефон, мобильная версия, поиск, политика и доступы.",
+      "reading_time": "2 мин чтения",
+      "preview_url": "https://murzzsite.github.io/slobodyanyuk-web/blog/preview/31e5a74b7043/chto-proverit-posle-zapuska-sayta/"
+    },
+    {
+      "slug": "gde-teryayutsya-zayavki",
+      "path": "articles/gde-teryayutsya-zayavki.md",
+      "title": "Где теряются заявки: проверка за один вечер",
+      "description": "Простая проверка пути клиента от объявления до ответа: где обращения пропадают и что с этим сделать.",
+      "reading_time": "2 мин чтения",
+      "preview_url": "https://murzzsite.github.io/slobodyanyuk-web/blog/preview/2fface00fa8b/gde-teryayutsya-zayavki/"
+    },
+    {
+      "slug": "ii-agent-po-baze-znaniy",
+      "path": "articles/ii-agent-po-baze-znaniy.md",
+      "title": "ИИ-агент по базе знаний: что ему доверить",
+      "description": "Что делает ИИ-агент по базе знаний компании, какие вопросы ему доверить, а где нужен человек.",
+      "reading_time": "2 мин чтения",
+      "preview_url": "https://murzzsite.github.io/slobodyanyuk-web/blog/preview/2079c90cb752/ii-agent-po-baze-znaniy/"
+    },
+    {
       "slug": "lending-ili-sayt-pod-klyuch",
       "path": "articles/lending-ili-sayt-pod-klyuch.md",
       "title": "Лендинг или сайт под ключ: как выбрать под свою задачу",
@@ -17,6 +49,14 @@
       "description": "Когда бизнесу нужен Telegram-бот для заявок или записи, что он делает, что продумать до разработки и сколько это стоит.",
       "reading_time": "5 мин чтения",
       "preview_url": "https://murzzsite.github.io/slobodyanyuk-web/blog/preview/aa2d3c1a7f80/telegram-bot-dlya-zayavok-i-zapisi/"
+    },
+    {
+      "slug": "tilda-wordpress-ili-svoy-kod",
+      "path": "articles/tilda-wordpress-ili-svoy-kod.md",
+      "title": "Tilda, WordPress или свой код: как выбрать платформу",
+      "description": "Как выбрать платформу для сайта под задачу: конструктор, система управления или разработка на своём коде.",
+      "reading_time": "2 мин чтения",
+      "preview_url": "https://murzzsite.github.io/slobodyanyuk-web/blog/preview/86c15305c42b/tilda-wordpress-ili-svoy-kod/"
     },
     {
       "slug": "zayavki-s-sayta-v-amocrm",
